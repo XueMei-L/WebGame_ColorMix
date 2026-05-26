@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo de Juego</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="control-panel">
+        <div class="score-board">
+            SCORE: <span id="score-val">0</span>
+            <div style="font-size: 13px; color: #ffa726; margin-top: 5px;">HIGH: <span id="high-score-val">0</span></div>
+        </div>
+
+        <div class="control-group">
+            <button id="btn-bgm" class="status-btn off">BackgroundMusic</button>
+            <input type="range" id="bar-bgm" min="0" max="100" value="0">
+        </div>
+        <div class="control-group">
+            <button id="btn-sfx" class="status-btn on">SoundEffect</button>
+            <input type="range" id="bar-sfx" min="0" max="100" value="20">
+        </div>
+    </div>
+
+    <div class="game-container">
+        
+        <div class="level-controls">
+            <button id="btn-lvl1">Level 1</button>
+            <button id="btn-lvl2">Level 2</button>
+            <button id="btn-lvl3">Level 3</button>
+            <button id="btn-restart" style="background-color: #ff9800; color: rgb(0, 0, 0);">Restart</button>
+            <button id="btn-new-game" style="background-color: #028c59; color: rgb(0, 0, 0);">New Game</button>
+        </div>
+
+        <button id="btn-next" style="display: none;">Congratulation, +1000, Go Next Level!</button>
+
+        <canvas id="canvas2" width="50" height="50"></canvas>
+
+        <canvas id="myCanvas" width="800" height="500"></canvas>
+    </div>
+    
+    <audio id="bgm" src="./music/Background.mp3" type="audio/mpeg" loop></audio>
+    
+    <script src="main.js"></script>
+</body>
+</html>
