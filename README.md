@@ -5,7 +5,7 @@ Un juego de lógica y colores en cuadrícula creado con HTML5 Canvas y Web Audio
 ---
 
 ## 🎮 Jugar en línea
-> 🔗 **Enlace de GitHub Pages:** `[Inserta tu enlace aquí más tarde]`
+> 🔗 **Enlace de GitHub Pages:** `https://xuemei-l.github.io/WebGame_ColorMix/`
 
 ---
 
